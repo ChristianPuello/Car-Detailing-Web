@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS clients (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  age INTEGER,
+  car TEXT,
+  lastService TEXT,
+  lat REAL,
+  lng REAL
+);

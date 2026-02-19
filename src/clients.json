@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "age": 32,
+    "car": "2018 Toyota Camry",
+    "lastService": "Interior Detail",
+    "lat": 28.6024,
+    "lng": -81.2001
+  },
+  {
+    "id": 2,
+    "name": "Maria Lopez",
+    "age": 27,
+    "car": "2021 Honda Civic",
+    "lastService": "Full Detail",
+    "lat": 28.5383,
+    "lng": -81.3792
+  }
+]
